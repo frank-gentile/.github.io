@@ -160,5 +160,14 @@
     </section>
   </main>
   <footer><span>Frank Gentile</span><a href="mailto:fgentile@udel.edu">fgentile@udel.edu</a><a href="#home">Back to top ↑</a></footer>
+  <!-- GoatCounter: page views, plus clicks on PDF links -->
+  <script>
+    document.querySelectorAll('a[href$=".pdf"]').forEach(function (link) {
+      link.dataset.goatcounterClick = 'pdf: ' + link.getAttribute('href');
+      link.dataset.goatcounterTitle = link.textContent.replace('↗', '').trim();
+    });
+  </script>
+  <script data-goatcounter="https://fgentile.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
